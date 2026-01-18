@@ -1,0 +1,1439 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique&display=swap");
+@font-face {
+    font-family: "Blacker Display";
+    src: url("./fonts/blacker/Blacker-Display-Bold-trial.ttf");
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 16px 162px;
+    @media (max-width: 1024px) {
+        padding: 16px 20px;
+    }
+    .custom-nav {
+        justify-content: space-between;
+        .navbar-nav {
+            gap: 24px;
+            @media (max-width: 992px) {
+                text-align: center;
+            }
+            .nav-item {
+                .nav-link {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    color: #231f20;
+                }
+            }
+        }
+        .contact-btn-div {
+            @media (max-width: 992px) {
+                text-align: center;
+            }
+            button {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+            }
+        }
+    }
+}
+
+.banner-section {
+    background-image: url("./images/home-banner-image.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    height: 100%;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    .outer-content-div {
+        padding-top: 175px;
+        padding-left: 162px;
+        max-width: 780px;
+        @media (max-width: 1024px) {
+            padding-left: 22px;
+            padding-right: 22px;
+        }
+        .heading-text {
+            font-family: "Blacker Display", sans-serif;
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 68px;
+            text-align: left;
+            color: white;
+            margin-bottom: 8px;
+            @media (max-width: 1024px) {
+                font-size: 40px;
+                line-height: 37.62px;
+            }
+        }
+        .paragraph-text {
+            font-family: "Zen Kaku Gothic Antique", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 28px;
+            text-align: left;
+            color: white;
+            @media (max-width: 1024px) {
+                font-size: 16px;
+                line-height: 23.17px;
+            }
+        }
+        .parallel-btn-div {
+            margin-top: 40px;
+            display: flex;
+            gap: 24px;
+            .contact-us-btn {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #a2b651;
+            }
+            .learn-more-btn {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: transparent;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #ffffff;
+            }
+        }
+
+        .banner-logo-outer-div {
+            padding-top: 129px;
+            .trusted-by-text {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 14px;
+                font-weight: 700;
+                line-height: 20.27px;
+                letter-spacing: 0.025em;
+                color: white;
+                margin-bottom: 20px;
+            }
+            .logo-parallel-div {
+                display: flex;
+                gap: 50px;
+                @media (max-width: 1024px) {
+                    flex-wrap: wrap;
+                    gap: 24px;
+                }
+            }
+        }
+    }
+}
+
+.candidate-customer-section {
+    max-width: 1920px;
+    margin: 10px auto 0;
+    .outer-div {
+        display: flex;
+        gap: 10px;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+        }
+        .card-half {
+            background-color: #728638;
+            text-decoration: none;
+            color: white;
+            display: block;
+            flex: 1;
+            padding: 46px 12px;
+            @media (max-width: 1024px) {
+                padding: 60px 20px;
+            }
+            .content-div {
+                max-width: 391px;
+                width: 100%;
+                margin: 0 auto;
+                .heading-text {
+                    font-family: "Blacker Display", sans-serif;
+                    font-size: 40px;
+                    font-weight: 700;
+                    line-height: 37.62px;
+                    margin-bottom: 10px;
+                    @media (max-width: 1024px) {
+                        font-size: 32px;
+                        font-weight: 500;
+                        line-height: 30.05px;
+                        letter-spacing: 0.02em;
+                    }
+                }
+                .desc {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    margin-bottom: 24px;
+                }
+                .learn-more {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 500;
+                    line-height: 23.17px;
+                    color: white;
+                    text-decoration: none;
+                    img {
+                    }
+                }
+            }
+        }
+    }
+}
+
+.manage-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .heading-div {
+        font-family: "Blacker Display";
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 47.02px;
+        text-align: left;
+        padding-top: 120px;
+        padding-left: 162px;
+        padding-right: 42px;
+        padding-bottom: 62px;
+        @media (max-width: 1024px) {
+            padding-right: 20px;
+            padding-left: 20px;
+            padding-top: 60px;
+            padding-bottom: 40px;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 33.86px;
+            text-align: left;
+        }
+    }
+    .manage-card {
+        margin-bottom: 10px;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        .content-div {
+            max-width: 774px;
+            padding-left: 162px;
+            padding-top: 100px;
+            padding-bottom: 100px;
+            @media (max-width: 1024px) {
+                padding-top: 94px;
+                padding-bottom: 94px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            .headingg {
+                font-family: "Blacker Display";
+                font-size: 48px;
+                font-weight: 700;
+                line-height: 57.6px;
+                text-align: left;
+                margin-bottom: 16px;
+                color: white;
+                @media (max-width: 1024px) {
+                    font-size: 32px;
+                    line-height: 30.05px;
+                    letter-spacing: 0.02em;
+                }
+            }
+            .desc {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 23.17px;
+                text-align: left;
+                margin-bottom: 16px;
+                color: white;
+            }
+            a {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 28px;
+                text-align: left;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                color: #ffffff;
+                text-decoration: none;
+            }
+        }
+    }
+    .accounting-card {
+        background-image: url("./images/accounting-bg.png");
+    }
+    .bookkeeping-card {
+        background-image: url("./images/bookkeeping-bg.png");
+    }
+    .auditing-card {
+        background-image: url("./images/auditing-bg.png");
+    }
+}
+
+.industry-insights-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .heading-div {
+        padding: 160px 162px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            padding: 60px 20px 40px;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .headingg {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 33.86px;
+            }
+        }
+        .btn-div {
+            button {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #a2b651;
+            }
+        }
+    }
+    .parallel-div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .img-div {
+            flex: 1;
+            @media (max-width: 1024px) {
+                width: 100%;
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+        .content-div {
+            flex: 1;
+            .content-inner {
+                max-width: 570px;
+                width: 100%;
+                @media (max-width: 1024px) {
+                    padding-top: 24px;
+                    padding-bottom: 24px;
+                }
+                .date-text {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 20.27px;
+                    color: #5e5d5d;
+                    margin-bottom: 24px;
+                    padding-left: 40px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .heading-text {
+                    font-family: "Blacker Display";
+                    font-size: 24px;
+                    font-weight: 500;
+                    line-height: 22.54px;
+                    letter-spacing: 0.02em;
+                    color: #231f20;
+                    padding-left: 40px;
+                    margin-bottom: 16px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .desc {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    margin-bottom: 24px;
+                    padding-left: 40px;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 3;
+                    -webkit-box-orient: vertical;
+                    overflow: hidden;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                a {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 500;
+                    line-height: 23.17px;
+                    color: #231f20;
+                    text-decoration: none;
+                    padding-left: 40px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+            }
+            .content-inner-2 {
+                max-width: 680px;
+                .date-text {
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .heading-text {
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .desc {
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                a {
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+            }
+        }
+    }
+    .unparallel-div {
+        @media (max-width: 1024px) {
+            flex-direction: column-reverse;
+        }
+    }
+}
+
+.ready-to-take-section {
+    max-width: 1920px;
+    margin: 0 auto;
+    width: 100%;
+    min-height: 80vh;
+    background-image: url("./images/ready-to-take-business.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    .content-div {
+        max-width: 716px;
+        width: 100%;
+        text-align: center;
+        margin: 0 auto;
+        padding-top: 70px;
+        @media (max-width: 1024px) {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .heading-text {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            margin-bottom: 8px;
+            color: white;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 33.86px;
+                text-align: center;
+            }
+        }
+        .desc {
+            font-family: "Zen Kaku Gothic Antique";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 23.17px;
+            text-align: center;
+            margin-bottom: 24px;
+            color: white;
+        }
+        button {
+            font-family: "Zen Kaku Gothic Antique";
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 23.17px;
+            padding: 9px 16px;
+            color: #728638;
+            border-radius: 6px;
+            border: none;
+            background-color: white;
+        }
+    }
+}
+
+.faq-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 160px 16px;
+    @media (max-width: 1024px) {
+        padding: 60px 20px;
+    }
+    .inner-faq-div {
+        .heaiding {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            text-align: center;
+            margin-bottom: 40px;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 33.86px;
+                text-align: left;
+            }
+        }
+    }
+    .faq-outer {
+        max-width: 768px;
+        width: 100%;
+        margin: 0 auto;
+        .accordion-custom {
+            .accordion-item {
+                border: none;
+                .accordion-header {
+                    border-top: 1px solid #e7e7e7;
+                    border-bottom: 1px solid #e7e7e7;
+                    &:not(:last-child) {
+                        border-bottom: none;
+                    }
+                    button {
+                        font-family: "Blacker Display";
+                        font-size: 24px;
+                        font-weight: 500;
+                        line-height: 22.54px;
+                        letter-spacing: 0.02em;
+                        padding: 24px 8px;
+                    }
+                }
+                .accordion-button:not(.collapsed) {
+                    background-color: transparent;
+                }
+                .accordion-button:focus {
+                    box-shadow: none;
+                }
+                .accordion-body {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    padding: 10px;
+                    color: #5e5d5d;
+                }
+            }
+        }
+    }
+}
+
+.lets-connect-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .parallel-div {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+        }
+        .form-div {
+            flex: 1;
+            @media (max-width: 1024px) {
+                padding: 50px 20px;
+            }
+            h2 {
+                max-width: 451px;
+                margin: 0 auto;
+                font-family: "Blacker Display";
+                font-size: 50px;
+                font-weight: 700;
+                line-height: 47.02px;
+                margin-bottom: 32px;
+                @media (max-width: 1024px) {
+                    font-size: 36px;
+                    font-weight: 700;
+                    line-height: 33.86px;
+                }
+            }
+            form {
+                max-width: 451px;
+                margin: 0 auto;
+                .parallel-input-div {
+                    display: flex;
+                    gap: 24px;
+                }
+                .input-div {
+                    width: 100%;
+                    margin-bottom: 16px;
+                    label {
+                        font-family: "Zen Kaku Gothic Antique";
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 23.17px;
+                        margin-bottom: 4px;
+                    }
+                    input {
+                        width: 100%;
+                        padding: 9px 13px;
+                        outline: none;
+                        border: 1px solid #d1d5db;
+                        border-radius: 6px;
+                    }
+                    .contact-us-btn {
+                        font-family: "Zen Kaku Gothic Antique", sans-serif;
+                        font-size: 16px;
+                        font-weight: 500;
+                        line-height: 23.17px;
+                        background-color: #a2b651;
+                        box-shadow: 0px 1px 2px 0px #0000000d;
+                        padding: 9px 16px;
+                        border-radius: 8px;
+                        border: none;
+                        color: white;
+                        border: 2px solid #a2b651;
+                        max-width: fit-content;
+                    }
+                }
+            }
+        }
+        .img-div {
+            flex: 1;
+            width: 100%;
+            img {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.footer-section {
+    background-color: #231f20;
+    color: white;
+    max-width: 1920px;
+    width: 100%;
+    padding: 60px 24px 100px;
+    margin: 0 auto;
+    .parallel-div {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+        }
+        .first-column {
+            max-width: 546px;
+            .logo-div {
+                max-width: 212px;
+                width: 100%;
+                margin-bottom: 16px;
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+            .content-div {
+                font-family: "Zen Kaku Gothic Antique";
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 23.17px;
+            }
+        }
+        .second-column {
+            .links-div {
+                display: flex;
+                gap: 24px;
+                margin-bottom: 40px;
+                a {
+                    font-family: "Zen Kaku Gothic Antique";
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    color: white;
+                    text-decoration: none;
+                }
+            }
+            .social-icon-div {
+                display: flex;
+                gap: 46px;
+                margin-bottom: 40px;
+                a {
+                    img {
+                    }
+                }
+            }
+            .copy-right {
+                font-size: 12px;
+                font-weight: 400;
+                line-height: 14.52px;
+                color: white;
+            }
+        }
+    }
+}
+
+// Candidate css
+.explore-opportunity-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .content-div {
+        padding: 60px 0;
+        text-align: center;
+        max-width: 790px;
+        margin: 0 auto;
+        width: 100%;
+        @media (max-width: 1024px) {
+            padding: 60px 20px;
+        }
+        .heading-text {
+            font-family: "Blacker Display";
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 56.43px;
+            text-align: center;
+            margin-bottom: 16px;
+            color: #231f20;
+            @media (max-width: 1024px) {
+                font-size: 40px;
+                font-weight: 700;
+                line-height: 37.62px;
+                text-align: center;
+            }
+        }
+        .text-div {
+            font-family: "Zen Kaku Gothic Antique", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 23.17px;
+            text-align: center;
+            color: #5e5d5d;
+            margin-bottom: 16px;
+        }
+        .btn-div {
+            @media (max-width: 1024px) {
+                width: 100%;
+            }
+            button {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #a2b651;
+                @media (max-width: 1024px) {
+                    width: 100%;
+                }
+            }
+        }
+    }
+    .img-div {
+        width: 100%;
+        @media (max-width: 575px) {
+            height: 281px;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+.candidates-work-well-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 120px 162px;
+    @media (max-width: 1024px) {
+        padding: 60px 20px;
+    }
+    .parallel-div {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            margin-bottom: 16px;
+            gap: 24px;
+        }
+        .left-col {
+            max-width: 441px;
+            width: 100%;
+            .heading-text {
+                font-family: "Blacker Display";
+                font-size: 50px;
+                font-weight: 700;
+                line-height: 47.02px;
+                margin-bottom: 24px;
+                @media (max-width: 1024px) {
+                    font-size: 36px;
+                    line-height: 33.86px;
+                }
+            }
+            button {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #a2b651;
+            }
+        }
+        .right-col {
+            max-width: 615px;
+            width: 100%;
+            .parallel-div {
+                display: flex;
+                gap: 24px;
+                margin-bottom: 32px;
+                .half-card {
+                    img {
+                        max-width: 18px;
+                        width: 100%;
+                        margin-bottom: 20px;
+                    }
+                    .headingg {
+                        font-family: "Blacker Display";
+                        font-size: 24px;
+                        font-weight: 500;
+                        line-height: 22.54px;
+                        letter-spacing: 0.02em;
+                        color: #231f20;
+                        margin-bottom: 8px;
+                    }
+                    .desc {
+                        font-family: "Zen Kaku Gothic Antique", sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 23.17px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.why-different-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .heading-div {
+        padding: 160px 162px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        @media (max-width: 1024px) {
+            padding: 60px 24px;
+        }
+        .headingg {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                line-height: 33.86px;
+            }
+        }
+    }
+    .parallel-div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+        }
+        .img-div {
+            flex: 1;
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+        .content-div {
+            flex: 1;
+            .content-inner {
+                max-width: 570px;
+                width: 100%;
+                @media (max-width: 1024px) {
+                    padding-top: 24px;
+                    padding-bottom: 24px;
+                }
+                .heading-text {
+                    font-family: "Blacker Display";
+                    font-size: 40px;
+                    font-weight: 700;
+                    line-height: 37.62px;
+                    color: #231f20;
+                    padding-left: 40px;
+                    margin-bottom: 16px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                        font-size: 32px;
+                        font-weight: 500;
+                        line-height: 30.05px;
+                        letter-spacing: 0.02em;
+                    }
+                }
+                .desc {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                    margin-bottom: 24px;
+                    padding-left: 40px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+            }
+            .content-inner-2 {
+                max-width: 635px;
+                background-color: #728638;
+                .date-text {
+                    color: white;
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .heading-text {
+                    color: white;
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+                .desc {
+                    color: white;
+                    padding-left: 162px;
+                    @media (max-width: 1024px) {
+                        padding-left: 20px;
+                        padding-right: 20px;
+                    }
+                }
+            }
+        }
+    }
+    .parallel-div-2 {
+        background-color: #728638;
+    }
+}
+
+.unlock-your-potential-section {
+    background-image: url("./images/unlock-potential.png");
+}
+
+.elevate-bg {
+    background-image: url("./images/elevate-bg.png");
+}
+
+.who-we-serve-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 120px 162px;
+    @media (max-width: 1024px) {
+        padding: 60px 24px;
+    }
+    .left-col {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 60px;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .heading-text {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                line-height: 33.86px;
+            }
+        }
+        button {
+            font-family: "Zen Kaku Gothic Antique", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 23.17px;
+            background-color: #a2b651;
+            box-shadow: 0px 1px 2px 0px #0000000d;
+            padding: 9px 16px;
+            border-radius: 8px;
+            border: none;
+            color: white;
+            border: 2px solid #a2b651;
+        }
+    }
+
+    .right-col {
+        flex: 1;
+        width: 100%;
+        .parallel-div {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 32px;
+            @media (max-width: 1024px) {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+            }
+            .half-card {
+                flex: 1;
+                display: flex;
+                gap: 18px;
+                justify-content: flex-start;
+                .img-div {
+                    max-width: 18px;
+                    min-width: 18px;
+                    img {
+                        width: 100%;
+                        margin-bottom: 20px;
+                    }
+                }
+                .headingg {
+                    font-family: "Blacker Display";
+                    font-size: 24px;
+                    font-weight: 500;
+                    line-height: 22.54px;
+                    letter-spacing: 0.02em;
+                    color: #231f20;
+                    margin-bottom: 8px;
+                }
+                .desc {
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 23.17px;
+                }
+            }
+        }
+    }
+}
+
+// Sliders css
+.testimonial-slider-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    height: 778px;
+    @media (max-width: 1024px) {
+        height: 100%;
+    }
+    .slider-div-testimonial {
+        width: 100%;
+        height: 100%;
+        .parallel-div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+            padding-right: 160px;
+            @media (max-width: 1024px) {
+                flex-direction: column;
+                padding-right: 0;
+                align-items: flex-start;
+                gap: 70px;
+            }
+            .left-outer-div {
+                position: relative;
+                @media (max-width: 1024px) {
+                    width: 100%;
+                }
+                .left-bg {
+                    background-color: #728638;
+                    max-width: 423px;
+                    width: 100%;
+                    min-width: 823px;
+                    height: 100%;
+                    min-height: 778px;
+                    @media (max-width: 1440px) {
+                        min-width: 423px;
+                    }
+                    @media (max-width: 1024px) {
+                        width: 100%;
+                        min-width: 100%;
+                        max-width: 100%;
+                        min-height: 650px;
+                    }
+                }
+                .img-div {
+                    position: absolute;
+                    // top: 0;
+                    // bottom: 0;
+                    top: 0;
+                    bottom: 0;
+                    right: -100px;
+                    height: 100%;
+                    margin: auto;
+                    display: flex;
+                    align-items: flex-start;
+                    flex-direction: column;
+                    justify-content: center;
+                    @media (max-width: 1024px) {
+                        right: unset;
+                        left: 0;
+                        top: 0;
+                        bottom: unset;
+                        justify-content: flex-start;
+                    }
+                    img {
+                    }
+                    .name-div {
+                        margin-top: 24px;
+                        font-family: "Blacker Display";
+                        font-size: 24px;
+                        font-weight: 500;
+                        line-height: 22.54px;
+                        letter-spacing: 0.02em;
+                        color: white;
+                        margin-bottom: 8px;
+                        @media (max-width: 1024px) {
+                            padding-left: 20px;
+                        }
+                    }
+                    .job-div {
+                        font-family: "Zen Kaku Gothic Antique", sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 23.17px;
+                        color: #f1f1f1;
+                        @media (max-width: 1024px) {
+                            padding-left: 20px;
+                        }
+                    }
+                }
+            }
+            .right-outer-div {
+                max-width: 545px;
+                width: 100%;
+                position: relative;
+                @media (max-width: 1024px) {
+                    padding: 20px 20px 100px;
+                }
+                .heading-div {
+                    font-family: "Blacker Display";
+                    font-size: 48px;
+                    font-weight: 700;
+                    line-height: 57.6px;
+                    color: #231f20;
+                    margin-bottom: 24px;
+                    @media (max-width: 1024px) {
+                        font-family: "Blacker Display";
+                        font-size: 36px;
+                        font-weight: 700;
+                        line-height: 33.86px;
+                        text-align: left;
+                    }
+                }
+                .text-div {
+                    color: #5e5d5d;
+                    font-family: "Zen Kaku Gothic Antique", sans-serif;
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 34.75px;
+                }
+                .quotes-up {
+                    position: absolute;
+                    top: -100px;
+                    left: 0;
+                    @media (max-width: 1024px) {
+                        left: 20px;
+                        top: -50px;
+                    }
+                }
+                .quotes-down {
+                    position: absolute;
+                    bottom: -100px;
+                    right: 0;
+                    @media (max-width: 1024px) {
+                        bottom: 50px;
+                        right: 20px;
+                    }
+                }
+            }
+        }
+        .carousel-control-prev {
+            height: fit-content;
+            width: fit-content;
+            left: unset;
+            right: 676px;
+            bottom: 200px;
+            top: unset;
+            @media (max-width: 1024px) {
+                bottom: 0;
+                right: 20px;
+                left: 20px;
+            }
+        }
+        .carousel-control-next {
+            height: fit-content;
+            width: fit-content;
+            left: unset;
+            right: 626px;
+            bottom: 200px;
+            top: unset;
+            @media (max-width: 1024px) {
+                bottom: 0;
+                right: 0;
+                left: 60px;
+            }
+        }
+        .carousel-indicators {
+            bottom: 83px;
+            width: fit-content;
+            left: 0;
+            right: 0px;
+            margin: auto;
+            @media (max-width: 1024px) {
+                bottom: 0;
+            }
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: black;
+        }
+    }
+}
+
+.browse-roles-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    .heading-div {
+        padding: 160px 162px 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            padding: 60px 20px 40px;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .headingg {
+            font-family: "Blacker Display";
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 47.02px;
+            @media (max-width: 1024px) {
+                font-size: 36px;
+                font-weight: 700;
+                line-height: 33.86px;
+            }
+        }
+        .btn-div {
+            button {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+                background-color: #a2b651;
+                box-shadow: 0px 1px 2px 0px #0000000d;
+                padding: 9px 16px;
+                border-radius: 8px;
+                border: none;
+                color: white;
+                border: 2px solid #a2b651;
+            }
+        }
+    }
+    .text-div {
+        //styleName: regular-16-zen;
+        font-family: "Zen Kaku Gothic Antique", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 23.17px;
+        color: #5e5d5d;
+        padding: 0px 162px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        @media (max-width: 1024px) {
+            flex-direction: column;
+            padding: 10px 20px 40px;
+            align-items: flex-start;
+            gap: 16px;
+        }
+    }
+
+    .browser-jobs-outer-slider-div {
+        padding: 0px 162px 16px;
+        @media (max-width: 1024px) {
+            padding: 0 20px 16px;
+        }
+        .job-card {
+            background-color: #f5f5f5;
+            border-radius: 6px;
+            padding: 24px;
+            max-width: 356px;
+            .job-header {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 34.75px;
+                img {
+                }
+            }
+            .desc {
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                margin-bottom: 24px;
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 23.17px;
+            }
+            .view-offer {
+                text-decoration: none;
+                color: #231f20;
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 23.17px;
+            }
+        }
+    }
+}
+
+.our-offices-section {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding-bottom: 120px;
+    padding-top: 120px;
+    .heading-div {
+        font-family: "Blacker Display";
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 47.02px;
+        margin-bottom: 60px;
+    }
+    .office-card {
+        margin-bottom: 32px;
+        .heading {
+            font-family: "Blacker Display";
+            font-size: 24px;
+            font-weight: 500;
+            line-height: 22.54px;
+            letter-spacing: 0.02em;
+            color: #231f20;
+            margin-bottom: 16px;
+        }
+        .icon-text-div {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 10px;
+            .icon-div {
+                max-width: 20px;
+                img {
+                    width: 100%;
+                }
+            }
+            .text-div {
+                font-family: "Zen Kaku Gothic Antique", sans-serif;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 23.17px;
+                color: #5e5d5d;
+            }
+        }
+    }
+}
